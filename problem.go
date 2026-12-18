@@ -46,7 +46,6 @@ type Problem struct {
 	// Clients consuming problem details MUST ignore any such extensions that they don't recognize;
 	// this allows problem types to evolve and include additional information in the future.
 	//
-	//nolint:tagliatelle // It doesn't understand embed yet.
 	Extra map[string]any `json:",embed"`
 
 	// Type is a URI reference that identifies the problem type.
